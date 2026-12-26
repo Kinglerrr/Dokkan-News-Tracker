@@ -10,13 +10,13 @@ A lightweight Google Chrome extension that ensures you never miss the latest new
 *   **Real-time Updates:** Automatically fetches the latest news data from the web (English Version).
 *   **Mini Dashboard:** A clean, visually appealing quick-view interface right on your browser toolbar.
 *   **System Notifications (Push Notifications):** Displays Windows/Mac pop-up notifications as soon as a new article is available.
-*   **Flexible Customization:** Allows users to set the background auto-check interval (from 1 minute to 3 hours) to optimize performance and avoid connection blocks.
-*   **Optimized & Lightweight:** Processes JSON data blazingly fast with zero RAM bloat, smoothly bypassing CORS security barriers.
+*   **Flexible Customization:** Allows users to set the background auto-check interval (from 1 minute to 3 hours) to optimize performance.
+*   **Optimized & Lightweight:** Processes JSON data blazingly fast with zero RAM bloat.
 
 ##  File Structure
 
 The project includes the following core files:
-*   `manifest.json`: The root configuration file (using the latest Manifest V3 standard).
+*   `manifest.json`: The root configuration file.
 *   `background.js`: The background Service Worker handling the alarm clock and notification triggers.
 *   `popup.html` & `popup.css`: The HTML structure and CSS styling for the Mini Dashboard.
 *   `popup.js`: The script that handles data fetching from the server and renders it on the dashboard.
