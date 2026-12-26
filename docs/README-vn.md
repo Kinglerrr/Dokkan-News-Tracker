@@ -3,23 +3,23 @@
 
 #  Dokkan News Tracker (Chrome Extension)
 
-Một tiện ích mở rộng gọn nhẹ dành cho Google Chrome giúp bạn không bao giờ bỏ lỡ bất kỳ tin tức mới nào từ **Dokkan Battle**. Tiện ích sẽ âm thầm chạy ngầm và gửi thông báo trực tiếp đến màn hình máy tính của bạn ngay khi có sự kiện mới!!
+Một tiện ích mở rộng gọn nhẹ dành cho Google Chrome giúp bạn không bao giờ bỏ lỡ bất kỳ tin tức mới nào từ **Dokkan Battle**. Tiện ích sẽ âm thầm chạy ngầm và gửi thông báo trực tiếp đến màn hình ngay khi có sự kiện mới.
 
 ##  Tính năng nổi bật
 
 *   **Cập nhật thời gian thực:** Tự động lấy dữ liệu tin tức mới nhất từ trang web (Phiên bản Tiếng Anh).
 *   **Mini Dashboard:** Giao diện xem nhanh tin tức gọn gàng, đẹp mắt ngay trên thanh công cụ của trình duyệt.
 *   **Thông báo hệ thống (Push Notifications):** Hiển thị thông báo dạng Pop-up của Windows/Mac ngay khi có bài báo mới.
-*   **Tùy chỉnh linh hoạt:** Cho phép người dùng tự cài đặt thời gian kiểm tra ngầm (từ 1 phút đến 3 giờ) để tối ưu hóa hiệu suất và tránh bị trang web chặn kết nối.
-*   **Tối ưu và Nhẹ nhàng:** Xử lý dữ liệu JSON nhanh chóng, không tiêu tốn RAM, vượt qua các rào cản bảo mật CORS một cách mượt mà.
+*   **Tùy chỉnh linh hoạt:** Cho phép người dùng tự cài đặt thời gian kiểm tra ngầm (từ 1 phút đến 3 giờ) để tối ưu hóa hiệu suất
+*   **Tối ưu và Nhẹ nhàng:** Xử lý dữ liệu JSON nhanh chóng, không tiêu tốn RAM.
 
 ##  Cấu trúc thư mục
 
 Dự án bao gồm các tệp tin chính sau:
-*   `manifest.json`: Tệp cấu hình gốc của tiện ích (Sử dụng chuẩn Manifest V3 mới nhất).
-*   `background.js`: Tiến trình chạy ngầm (Service Worker), xử lý đồng hồ báo thức và gửi lệnh thông báo.
-*   `popup.html` & `popup.css`: Khung giao diện HTML và thiết kế CSS của Mini Dashboard.
-*   `popup.js`: Script xử lý logic lấy dữ liệu từ máy chủ và in lên giao diện bảng điều khiển.
+*   `manifest.json`: Tệp cấu hình gốc của tiện ích.
+*   `background.js`: Tiến trình chạy ngầm, xử lý đồng hồ báo thức và gửi lệnh thông báo.
+*   `popup.html` & `popup.css`: Khung giao diện HTML và thiết kế CSS.
+*   `popup.js`: Script xử lý logic lấy dữ liệu từ máy chủ và in lên giao diện bảng.
 *   `icon.png`: Biểu tượng của tiện ích.
 
 ##  Hướng dẫn cài đặt
